@@ -2,7 +2,7 @@
 title: 关于
 description: 关于本站及其作者CasYYY的一切。
 date: 2026-10-20
-lastmod: 2026-10-21
+lastmod: 2026-12-17
 layout: 'about'
 slug: 'about'
 image: 'saki_sanrio.png'
@@ -40,7 +40,7 @@ menu:
 
 - **电子邮件**: [huangjinyangyang@hotmail.com](mailto:huangjinyangyang@hotmail.com)
 - **BiliBili**: [三千璃世界](https://space.bilibili.com/327219905)
-- **GitHub**: [CasYYY](https://github.com/mir12lyy-cloud/)
+- **GitHub**: [CasYYY](https://github.com/casyyy-59)
 
 ---
 
