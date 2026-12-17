@@ -17,7 +17,7 @@ slug = "the_start"
 
 ## 创站动机
 
-开自己的博客属于是自己想开了。没有特别多的理由。打算开一个博客站记载自己的学习旅途，代码什么的。  
+开自己的博客属于是自己想开了。没有特别多的理由。打算开一个博客站记载自己的学习旅途，代码什么的。
 
 ### 一些旧事
 
@@ -82,4 +82,4 @@ slug = "the_start"
 ![Saki + 1](go_go.jpg)
 
 > "Expressing all my feelings, saying anything I want to in the afterword."
-> ——— *世界の歩き方*
+> ——— _世界の歩き方_

@@ -1,135 +1,134 @@
 /* Place your custom SCSS in HUGO_SITE_FOLDER/assets/scss/custom.scss */
 .menu::-webkit-scrollbar {
-    display: none;
+  display: none;
 }
 
 :root {
+  --code-text-color: #4455dd;
 
-    --code-text-color: #4455dd;
+  --card-background: #f2f7ff;
 
-    --card-background: #f2f7ff;
+  --card-text-color-main: #2b3340;
 
-    --card-text-color-main: #2b3340;
+  &[data-scheme='dark'] {
+    --card-background: #121a29;
 
-    &[data-scheme="dark"] {
+    --code-text-color: #33aaee;
 
-        --card-background: #121a29;
-
-        --code-text-color: #33aaee;
-
-        --card-text-color-main: #c9d1e0;
-    }
+    --card-text-color-main: #c9d1e0;
+  }
 }
 
 html {
-    ::-webkit-scrollbar {
-        width: 20px;
-    }
+  ::-webkit-scrollbar {
+    width: 20px;
+  }
 
-    ::-webkit-scrollbar-track {
-        background-color: transparent;
-    }
+  ::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
 
-    ::-webkit-scrollbar-thumb {
-        background-color: #d6dee1;
-        border-radius: 20px;
-        border: 6px solid transparent;
-        background-clip: content-box;
-    }
+  ::-webkit-scrollbar-thumb {
+    background-color: #d6dee1;
+    border-radius: 20px;
+    border: 6px solid transparent;
+    background-clip: content-box;
+  }
 
-    ::-webkit-scrollbar-thumb:hover {
-        background-color: #a8bbbf;
-    }
-
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: #a8bbbf;
+  }
 }
 
 .highlight {
-    max-width: 102% !important;
-    background-color: var(--pre-background-color);
-    padding-top: 2.5em !important;
-    position: relative;
-    border-radius: 8px;
-    margin-left: -7px !important;
-    margin-right: -12px;
-    box-shadow: var(--shadow-l1) !important;
+  max-width: 102% !important;
+  background-color: var(--pre-background-color);
+  padding-top: 2.5em !important;
+  position: relative;
+  border-radius: 8px;
+  margin-left: -7px !important;
+  margin-right: -12px;
+  box-shadow: var(--shadow-l1) !important;
 
-    overflow: hidden;
+  overflow: hidden;
 
-    &:hover {
-        .copyCodeButton {
-            opacity: 1;
-        }
+  &:hover {
+    .copyCodeButton {
+      opacity: 1;
     }
+  }
 
-    [dir="rtl"] & {
-        direction: ltr;
-    }
+  [dir='rtl'] & {
+    direction: ltr;
+  }
 
-    pre {
-        margin: initial;
-        padding: 0;
-        margin: 0;
-        width: auto;
-    }
+  pre {
+    margin: initial;
+    padding: 0;
+    margin: 0;
+    width: auto;
+  }
 }
 
 .article-page .main-article .article-content {
-    img {
-        max-width: 96% !important;
-        height: auto !important;
-        border-radius: 8px;
-    }
+  img {
+    max-width: 96% !important;
+    height: auto !important;
+    border-radius: 8px;
+  }
 }
 
 .toc-nav li a {
-    color: var(--card-text-color);
+  color: var(--card-text-color);
 }
 
 .toc-nav li.active-class a {
-    color: var(--accent-color);
+  color: var(--accent-color);
 }
 
 @media (min-width: 1024px) {
-    .article-list--compact {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        background: none;
-        box-shadow: none;
-        gap: 1rem;
+  .article-list--compact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: none;
+    box-shadow: none;
+    gap: 1rem;
 
-        article {
-            background: var(--card-background);
-            border: none;
-            box-shadow: var(--shadow-l2);
-            margin-bottom: 8px;
-            margin-right: 8px;
-            border-radius: 16px;
-        }
+    article {
+      background: var(--card-background);
+      border: none;
+      box-shadow: var(--shadow-l2);
+      margin-bottom: 8px;
+      margin-right: 8px;
+      border-radius: 16px;
     }
+  }
 }
 
 .highlight::before {
-    content: "";
-    position: absolute;
-    top: 12px;
-    left: 20px;
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: #ff5f56;
-    box-shadow: 20px 0 0 #ffbd2e, 40px 0 0 #27c93f;
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 20px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ff5f56;
+  box-shadow:
+    20px 0 0 #ffbd2e,
+    40px 0 0 #27c93f;
 }
 
 #main-menu li a {
-    border-left: 3px solid transparent;
-    padding-left: 6px;
+  border-left: 3px solid transparent;
+  padding-left: 6px;
 }
 
 #main-menu li.current a {
-    border-left: 3px solid;
-    border-color: var(--accent-color);
+  border-left: 3px solid;
+  border-color: var(--accent-color);
 }
 
 .article-subtitle {
-    font-size: 1.5rem;
+  font-size: 1.5rem;
 }

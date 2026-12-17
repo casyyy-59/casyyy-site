@@ -3,14 +3,14 @@ title: 关于
 description: 关于本站及其作者CasYYY的一切。
 date: 2026-10-20
 lastmod: 2026-10-21
-layout: "about"
-slug: "about"
-image: "saki_sanrio.png"
+layout: 'about'
+slug: 'about'
+image: 'saki_sanrio.png'
 menu:
-    main: 
-        weight: -90
-        params:
-            icon: user
+  main:
+    weight: -90
+    params:
+      icon: user
 ---
 
 ## 关于作者
@@ -32,7 +32,7 @@ menu:
 ### 未来计划
 
 - 完善这个网站。把自己的想法和代码送入这里。
-- 打算把自己写的东西整合起来，送到自己的项目看看咸淡。  
+- 打算把自己写的东西整合起来，送到自己的项目看看咸淡。
 
 ## 联系我
 
@@ -45,6 +45,6 @@ menu:
 ---
 
 > "Live in this world. See this world. Feel it and truly accept every last moment."
-> —— *Arcaea*
+> —— _Arcaea_
 
 ---

@@ -5,98 +5,98 @@
 
 /* Background */
 .bg {
-    color: var(--chroma-text);
-    background-color: var(--chroma-background);
+  color: var(--chroma-text);
+  background-color: var(--chroma-background);
 }
 
 /* PreWrapper */
 .chroma {
-    color: var(--chroma-text);
-    background-color: var(--chroma-background);
-    -webkit-text-size-adjust: none;
+  color: var(--chroma-text);
+  background-color: var(--chroma-background);
+  -webkit-text-size-adjust: none;
 }
 
 /* Error */
 .chroma .err {
-    color: var(--chroma-error);
-    background-color: var(--chroma-error-background);
+  color: var(--chroma-error);
+  background-color: var(--chroma-error-background);
 }
 
 /* LineLink */
 .chroma .lnlinks {
-    outline: none;
-    text-decoration: none;
-    color: inherit;
+  outline: none;
+  text-decoration: none;
+  color: inherit;
 }
 
 /* LineTableTD */
 .chroma .lntd {
-    vertical-align: top;
-    padding: 0;
-    margin: 0;
-    border: 0;
+  vertical-align: top;
+  padding: 0;
+  margin: 0;
+  border: 0;
 }
 
 /* LineTable */
 .chroma .lntable {
-    border-spacing: 0;
-    padding: 0;
-    margin: 0;
-    border: 0;
-    width: 100%;
+  border-spacing: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  width: 100%;
+  display: block;
+
+  > tbody {
     display: block;
+    width: 100%;
 
-    >tbody {
-        display: block;
-        width: 100%;
+    > tr {
+      display: flex;
+      width: 100%;
 
-        >tr {
-            display: flex;
-            width: 100%;
-
-            >td:last-child {
-                overflow-x: auto;
-            }
-        }
+      > td:last-child {
+        overflow-x: auto;
+      }
     }
+  }
 }
 
 /* LineHighlight */
 .chroma .hl {
-    display: block;
-    width: 100%;
-    background-color: var(--chroma-line-highlight);
+  display: block;
+  width: 100%;
+  background-color: var(--chroma-line-highlight);
 }
 
 /* LineNumbersTable */
 .chroma .lnt {
-    white-space: pre;
-    -webkit-user-select: none;
-    user-select: none;
-    margin-right: 0.4em;
-    padding: 0 0.4em;
-    color: var(--chroma-line-number-table);
-    display: block;
+  white-space: pre;
+  -webkit-user-select: none;
+  user-select: none;
+  margin-right: 0.4em;
+  padding: 0 0.4em;
+  color: var(--chroma-line-number-table);
+  display: block;
 }
 
 /* LineNumbers */
 .chroma .ln {
-    white-space: pre;
-    -webkit-user-select: none;
-    user-select: none;
-    margin-right: 0.4em;
-    padding: 0 0.4em;
-    color: var(--chroma-line-number);
+  white-space: pre;
+  -webkit-user-select: none;
+  user-select: none;
+  margin-right: 0.4em;
+  padding: 0 0.4em;
+  color: var(--chroma-line-number);
 }
 
 /* Line */
 .chroma .line {
-    display: flex;
+  display: flex;
 }
 
 /* Optimise code block selection experience */
 span.line {
-    margin-left: 0.4em;
+  margin-left: 0.4em;
 }
 
 /* Keyword */
@@ -105,95 +105,95 @@ span.line {
 .chroma .kn,
 .chroma .kr,
 .chroma .kt {
-    color: var(--chroma-keyword);
+  color: var(--chroma-keyword);
 }
 
 /* KeywordConstant */
 .chroma .kc,
 .chroma .kp {
-    color: var(--chroma-keyword-constant);
+  color: var(--chroma-keyword-constant);
 }
 
 /* Name */
 .chroma .n {
-    color: var(--chroma-text);
+  color: var(--chroma-text);
 }
 
 /* NameAttribute */
 .chroma .na {
-    color: var(--chroma-name-attribute);
+  color: var(--chroma-name-attribute);
 }
 
 /* NameBuiltin */
 .chroma .nb {
-    color: var(--chroma-name-builtin);
+  color: var(--chroma-name-builtin);
 }
 
 /* NameBuiltinPseudo */
 .chroma .bp {
-    color: var(--chroma-name-builtin-pseudo);
+  color: var(--chroma-name-builtin-pseudo);
 }
 
 /* NameClass */
 .chroma .nc {
-    color: var(--chroma-name-class);
-    font-weight: var(--chroma-name-class-weight);
+  color: var(--chroma-name-class);
+  font-weight: var(--chroma-name-class-weight);
 }
 
 /* NameConstant */
 .chroma .no {
-    color: var(--chroma-name-constant);
-    font-weight: var(--chroma-name-constant-weight);
+  color: var(--chroma-name-constant);
+  font-weight: var(--chroma-name-constant-weight);
 }
 
 /* NameDecorator */
 .chroma .nd {
-    color: var(--chroma-name-decorator);
-    font-weight: var(--chroma-name-decorator-weight);
+  color: var(--chroma-name-decorator);
+  font-weight: var(--chroma-name-decorator-weight);
 }
 
 /* NameEntity */
 .chroma .ni {
-    color: var(--chroma-name-entity);
+  color: var(--chroma-name-entity);
 }
 
 /* NameException */
 .chroma .ne {
-    color: var(--chroma-name-exception);
-    font-weight: var(--chroma-name-exception-weight);
+  color: var(--chroma-name-exception);
+  font-weight: var(--chroma-name-exception-weight);
 }
 
 /* NameFunction */
 .chroma .nf,
 .chroma .fm {
-    color: var(--chroma-name-function);
-    font-weight: var(--chroma-name-function-weight);
+  color: var(--chroma-name-function);
+  font-weight: var(--chroma-name-function-weight);
 }
 
 /* NameLabel */
 .chroma .nl {
-    color: var(--chroma-name-label);
-    font-weight: var(--chroma-name-label-weight);
+  color: var(--chroma-name-label);
+  font-weight: var(--chroma-name-label-weight);
 }
 
 /* NameNamespace */
 .chroma .nn {
-    color: var(--chroma-name-namespace);
+  color: var(--chroma-name-namespace);
 }
 
 /* NameOther */
 .chroma .nx {
-    color: var(--chroma-name-other);
+  color: var(--chroma-name-other);
 }
 
 /* NameProperty */
 .chroma .py {
-    color: var(--chroma-name-property);
+  color: var(--chroma-name-property);
 }
 
 /* NameTag */
 .chroma .nt {
-    color: var(--chroma-name-tag);
+  color: var(--chroma-name-tag);
 }
 
 /* NameVariable */
@@ -202,17 +202,17 @@ span.line {
 .chroma .vg,
 .chroma .vi,
 .chroma .vm {
-    color: var(--chroma-name-variable);
+  color: var(--chroma-name-variable);
 }
 
 /* Literal */
 .chroma .l {
-    color: var(--chroma-literal);
+  color: var(--chroma-literal);
 }
 
 /* LiteralDate */
 .chroma .ld {
-    color: var(--chroma-literal-date);
+  color: var(--chroma-literal-date);
 }
 
 /* LiteralString */
@@ -225,37 +225,37 @@ span.line {
 .chroma .sx,
 .chroma .s1,
 .chroma .ss {
-    color: var(--chroma-string);
+  color: var(--chroma-string);
 }
 
 /* LiteralStringAffix */
 .chroma .sa {
-    color: var(--chroma-string-affix);
+  color: var(--chroma-string-affix);
 }
 
 /* LiteralStringDelimiter */
 .chroma .dl {
-    color: var(--chroma-string-delimiter);
+  color: var(--chroma-string-delimiter);
 }
 
 /* LiteralStringEscape */
 .chroma .se {
-    color: var(--chroma-string-escape);
+  color: var(--chroma-string-escape);
 }
 
 /* LiteralStringHeredoc */
 .chroma .sh {
-    color: var(--chroma-string-heredoc);
+  color: var(--chroma-string-heredoc);
 }
 
 /* LiteralStringRegex */
 .chroma .sr {
-    color: var(--chroma-string-regex);
+  color: var(--chroma-string-regex);
 }
 
 /* LiteralStringSymbol */
 .chroma .ss {
-    color: var(--chroma-string-symbol);
+  color: var(--chroma-string-symbol);
 }
 
 /* LiteralNumber */
@@ -266,20 +266,20 @@ span.line {
 .chroma .mi,
 .chroma .il,
 .chroma .mo {
-    color: var(--chroma-number);
+  color: var(--chroma-number);
 }
 
 /* Operator */
 .chroma .o,
 .chroma .ow,
 .chroma .or {
-    color: var(--chroma-operator);
-    font-weight: var(--chroma-operator-weight);
+  color: var(--chroma-operator);
+  font-weight: var(--chroma-operator-weight);
 }
 
 /* Punctuation */
 .chroma .p {
-    color: var(--chroma-punctuation);
+  color: var(--chroma-punctuation);
 }
 
 /* Comment */
@@ -287,82 +287,83 @@ span.line {
 .chroma .ch,
 .chroma .cm,
 .chroma .c1 {
-    color: var(--chroma-comment);
-    font-style: var(--chroma-comment-style);
+  color: var(--chroma-comment);
+  font-style: var(--chroma-comment-style);
 }
 
 /* CommentSpecial */
 .chroma .cs,
 .chroma .cp,
 .chroma .cpf {
-    color: var(--chroma-comment);
-    font-weight: var(--chroma-comment-special-weight);
-    font-style: var(--chroma-comment-style);
+  color: var(--chroma-comment);
+  font-weight: var(--chroma-comment-special-weight);
+  font-style: var(--chroma-comment-style);
 }
 
 /* Generic */
-.chroma .g {}
+.chroma .g {
+}
 
 /* GenericDeleted */
 .chroma .gd {
-    color: var(--chroma-generic-deleted);
-    background-color: var(--chroma-generic-deleted-background);
+  color: var(--chroma-generic-deleted);
+  background-color: var(--chroma-generic-deleted-background);
 }
 
 /* GenericEmph */
 .chroma .ge {
-    color: var(--chroma-generic-emph);
-    font-style: var(--chroma-generic-emph-style);
+  color: var(--chroma-generic-emph);
+  font-style: var(--chroma-generic-emph-style);
 }
 
 /* GenericError */
 .chroma .gr {
-    color: var(--chroma-generic-error);
+  color: var(--chroma-generic-error);
 }
 
 /* GenericHeading */
 .chroma .gh {
-    color: var(--chroma-generic-heading);
-    font-weight: var(--chroma-generic-heading-weight);
+  color: var(--chroma-generic-heading);
+  font-weight: var(--chroma-generic-heading-weight);
 }
 
 /* GenericInserted */
 .chroma .gi {
-    color: var(--chroma-generic-inserted);
-    background-color: var(--chroma-generic-inserted-background);
+  color: var(--chroma-generic-inserted);
+  background-color: var(--chroma-generic-inserted-background);
 }
 
 /* GenericOutput */
 .chroma .go {
-    color: var(--chroma-generic-output);
+  color: var(--chroma-generic-output);
 }
 
 /* GenericPrompt */
 .chroma .gp {
-    color: var(--chroma-generic-prompt);
+  color: var(--chroma-generic-prompt);
 }
 
 /* GenericStrong */
 .chroma .gs {
-    font-weight: var(--chroma-generic-strong-weight);
+  font-weight: var(--chroma-generic-strong-weight);
 }
 
 /* GenericSubheading */
 .chroma .gu {
-    color: var(--chroma-generic-subheading);
+  color: var(--chroma-generic-subheading);
 }
 
 /* GenericTraceback */
 .chroma .gt {
-    color: var(--chroma-generic-traceback);
+  color: var(--chroma-generic-traceback);
 }
 
 /* GenericUnderline */
 .chroma .gl {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 /* TextWhitespace */
 .chroma .w {
-    color: var(--chroma-whitespace);
+  color: var(--chroma-whitespace);
 }

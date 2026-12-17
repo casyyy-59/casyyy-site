@@ -1,7 +1,7 @@
 ---
-title: "链接"
-layout: "links"
-slug: "links"
+title: '链接'
+layout: 'links'
+slug: 'links'
 links:
   - title: GitHub
     description: 开源代码展示平台
@@ -21,10 +21,10 @@ links:
     image: Stack.png
 
 menu:
-    main: 
-        weight: -50
-        params:
-            icon: link
+  main:
+    weight: -50
+    params:
+      icon: link
 comments: false
 ---
 

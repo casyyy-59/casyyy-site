@@ -6,25 +6,25 @@
 *   @link: https://github.com/CaiJimmy/hugo-theme-stack
 */
 
-@use "breakpoints.scss";
-@use "variables.scss";
-@use "mixins.scss";
-@use "grid.scss";
+@use 'breakpoints.scss';
+@use 'variables.scss';
+@use 'mixins.scss';
+@use 'grid.scss';
 
-@use "external/normalize.scss";
+@use 'external/normalize.scss';
 
-@use "partials/menu.scss";
-@use "partials/article.scss";
-@use "partials/widgets.scss";
-@use "partials/footer.scss";
-@use "partials/pagination.scss";
-@use "partials/sidebar.scss";
-@use "partials/base.scss";
-@use "partials/layout/article.scss" as layout-article;
-@use "partials/layout/list.scss";
-@use "partials/layout/page404.scss";
-@use "partials/layout/search.scss";
-@use "partials/cookies.scss";
+@use 'partials/menu.scss';
+@use 'partials/article.scss';
+@use 'partials/widgets.scss';
+@use 'partials/footer.scss';
+@use 'partials/pagination.scss';
+@use 'partials/sidebar.scss';
+@use 'partials/base.scss';
+@use 'partials/layout/article.scss' as layout-article;
+@use 'partials/layout/list.scss';
+@use 'partials/layout/page404.scss';
+@use 'partials/layout/search.scss';
+@use 'partials/cookies.scss';
 
-@use "general.scss";
-@use "custom.scss";
+@use 'general.scss';
+@use 'custom.scss';
